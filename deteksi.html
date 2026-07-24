@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deteksi Tone Wajah | SkinTone AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="container nav-container">
+
+        <div class="logo">
+            <img src="img/logo.png" alt="SkinTone AI Logo">
+            <h2>SkinTone AI</h2>
+        </div>
+
+        <ul class="nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="deteksi.html">Deteksi</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+<section class="deteksi-page">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Deteksi Warna Tone Wajah</h2>
+
+            <p>
+                Upload gambar atau gunakan kamera untuk mengetahui kategori warna tone wajah menggunakan Artificial Intelligence.
+            </p>
+
+        </div>
+
+        <div class="deteksi-grid">
+
+            <!-- KIRI -->
+            <div class="upload-card">
+
+                <h3>📷 Upload / Webcam</h3>
+
+                <div class="preview-box">
+
+                    <img id="preview-image"
+                        src="https://placehold.co/400x300?text=Preview+Foto"
+                        alt="Preview">
+
+                    <div id="webcam-container"></div>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button class="btn" id="btn-webcam">
+                        Aktifkan Kamera
+                    </button>
+
+                    <input type="file" id="image-upload" accept="image/*">
+
+                </div>
+
+            </div>
+
+            <!-- KANAN -->
+            <div class="result-card">
+
+                <h3>🤖 Hasil Deteksi</h3>
+
+                <div class="hasil">
+
+                    <h1 id="hasil-label">-</h1>
+
+                    <p id="hasil-persentase">
+                        Menunggu gambar...
+                    </p>
+
+                </div>
+
+                <div id="label-container">
+
+                </div>
+
+                <hr>
+
+                <h3>🎨 Rekomendasi Outfit</h3>
+
+                <ul id="outfit-list">
+
+                    <li>-</li>
+
+                </ul>
+
+                <h3>💄 Rekomendasi Foundation</h3>
+
+                <ul id="foundation-list">
+
+                    <li>-</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/deteksi.js"></script>
+
+</body>
+
+</html>
