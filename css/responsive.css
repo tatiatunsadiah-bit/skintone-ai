@@ -1,0 +1,143 @@
+/* ==========================
+   TABLET
+========================== */
+
+@media screen and (max-width:992px){
+
+.hero-content,
+.deteksi-grid,
+.cards,
+.step-grid,
+.tech-grid{
+    grid-template-columns:1fr;
+}
+
+.hero-text{
+    text-align:center;
+}
+
+.hero-text p{
+    margin:auto auto 35px;
+}
+
+.hero-button{
+    justify-content:center;
+}
+
+.hero-image{
+    margin-top:20px;
+}
+
+.hero-image img{
+    width:80%;
+    margin:auto;
+}
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media screen and (max-width:768px){
+
+.container{
+    width:92%;
+}
+
+/* Navbar */
+
+.nav-container{
+    flex-direction:column;
+    height:auto;
+    padding:15px 0;
+    gap:15px;
+}
+
+.logo h2{
+    font-size:28px;
+}
+
+.logo img{
+    width:42px;
+}
+
+.nav-links{
+    gap:18px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* Hero */
+
+.hero{
+    min-height:auto;
+    padding-top:150px;
+    padding-bottom:60px;
+}
+
+.hero-content{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text p{
+    font-size:17px;
+}
+
+.hero-button{
+    justify-content:center;
+}
+
+.hero-image img{
+    width:95%;
+}
+
+/* Card */
+
+.cards,
+.step-grid,
+.tech-grid,
+.deteksi-grid{
+    grid-template-columns:1fr;
+}
+
+/* About */
+
+.about-card{
+    padding:30px;
+}
+
+.about-card h2{
+    font-size:34px;
+}
+
+.about-card h3{
+    font-size:24px;
+}
+
+.about-card p{
+    font-size:16px;
+}
+
+/* Contact */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:25px;
+}
+
+/* Footer */
+
+.footer-content{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+}
